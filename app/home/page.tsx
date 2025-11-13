@@ -1,5 +1,6 @@
 'use client';
 
+import ChatBar from "./ChatBar";
 import React from "react";
 
 interface UserDto {
@@ -65,6 +66,8 @@ export default function Home() {
           </div>
         </div>
       )}
+    
+      <ChatBar />
     </div>
   );
 }
